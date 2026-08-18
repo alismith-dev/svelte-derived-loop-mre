@@ -11,10 +11,11 @@ export class State {
     // Without experimental.async, Svelte does not wire this read into the outer
     // $derived's tracking; with the flag, it does causing the infinite loop.
     void this.innerDerived;
+
+    $inspect(this.innerDerived);
   }
 
   load = async () => {
-    console.log("load");
     await new Promise((r) => setTimeout(r, 1000));
 
     // Update $state, which dirties the $derived

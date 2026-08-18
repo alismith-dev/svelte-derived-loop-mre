@@ -16,4 +16,4 @@
   });
 </script>
 
-<p>items: {outerDerived.innerDerived.length}</p>
+<p>Count of innerDerived array items: {outerDerived.innerDerived.length}</p>
